@@ -1,0 +1,49 @@
+{
+  "courses": [
+    {
+      "id": "c226c216-e8cb-41db-aba0-03187018275d",
+      "title": "Introduction to Web Development",
+      "courseNumber": "IWD101",
+      "description": "Learn the basics of HTML, CSS, and JavaScript to build your first website.",
+      "startDate": "2025-04-03",
+      "days": 30,
+      "price": 4609,
+      "location": "Distance",
+      "imageUrl": "js-basics.jpg"
+    },
+    {
+      "id": "5242cb7d-22ac-4340-af72-dfc55a279191",
+      "title": "Advanced JavaScript Concepts",
+      "courseNumber": "AJC102",
+      "description": "Dive deep into JavaScript with topics like closures, prototypes, and async programming.",
+      "startDate": "2025-04-03",
+      "days": 45,
+      "price": 7650,
+      "location": "Distance",
+      "imageUrl": "advanced-js.jpg"
+    },
+    {
+      "id": "84bc54d0-0a02-4015-abab-15becf2b2b2a",
+      "title": "Responsive Web Design",
+      "courseNumber": "RWD101",
+      "description": "Master the art of creating websites that look great on any device.",
+      "startDate": "2025-04-14",
+      "days": 30,
+      "price": 4609,
+      "location": "Classroom",
+      "imageUrl": "responsivewebdesign.jpg"
+    },
+    {
+      "id": "91621d0d-7308-4aa4-a9a1-8fa6b5dd12a2",
+      "title": "Full Stack Development with Node.js",
+      "courseNumber": "FSD101",
+      "description": "Build complete web applications using Node.js, Express, and MongoDB.",
+      "startDate": "2025-04-14",
+      "days": 40,
+      "price": 8160,
+      "location": "Distance",
+      "imageUrl": "full-stack.jpg"
+    }
+  ],
+  "students": []
+}

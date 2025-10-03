@@ -1,0 +1,42 @@
+header {
+  background-color: #fff;
+  border-bottom: 1px solid #eaecf3;
+  display: flex;
+  width: 100%;
+  padding: 20px;
+  align-items: center;
+
+  div {
+    display: flex;
+    justify-content: flex-end;
+    margin-left: auto;
+  }
+
+  a {
+    text-decoration: none;
+
+    &.logo {
+      margin-right: 8px;
+
+      div {
+        align-items: center;
+
+        svg {
+          min-width: 64px;
+        }
+
+        p {
+          font-size: 1.25rem;
+          color: #000;
+        }
+      }
+    }
+  }
+}
+
+// Responsive Design
+@media (max-width: 320px) {
+  .logo-text {
+    display: none;
+  }
+}

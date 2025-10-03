@@ -1,0 +1,238 @@
+@use 'sections/normalize';
+@use 'sections/base';
+@use 'sections/header';
+
+// Variables
+$primary-color: #3498db;
+$secondary-color: #2c3e50;
+$text-color: #333;
+$background-color: #f4f4f4;
+
+@mixin input-styles {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+
+  &:focus {
+    outline: none;
+    border-color: $primary-color;
+  }
+}
+
+// Global Styles
+body {
+  font-family: Arial, sans-serif;
+  background-color: $background-color;
+  color: $text-color;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 8px;
+  margin-top: 90px;
+  line-height: 1.6;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+// Form Styles
+.booking-form {
+  display: grid;
+  gap: 20px;
+}
+
+.form-group {
+  display: grid;
+  gap: 5px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+textarea {
+  @include input-styles;
+}
+
+textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+// Course grid styles
+.course-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+
+  &__title {
+    text-align: center;
+    color: $secondary-color;
+    margin-bottom: 30px;
+  }
+
+  &__container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+  }
+}
+
+// Course card styles
+.course-card {
+  background-color: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  overflow: clip;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  }
+
+  &__title {
+    color: $primary-color;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+  }
+
+  &__description {
+    margin-bottom: 15px;
+    flex-grow: 1;
+    color: #000;
+  }
+
+  &__duration {
+    display: inline-block;
+    background-color: $primary-color;
+    color: #fff;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    align-self: flex-start;
+  }
+}
+
+.confirmation {
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+}
+
+.btn {
+  background-color: #3498db;
+  color: white;
+  text-decoration: none;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+  &:hover {
+    background-color: #246a99;
+  }
+}
+
+.book-button {
+  margin-top: 20px;
+  display: inline-block;
+}
+
+.course {
+  max-width: 800px;
+  margin: 90px auto 0;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  line-height: 1.6;
+
+  &__image {
+    width: 100%;
+    height: 300px;
+    overflow: hidden;
+  }
+
+  &__photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  &__details {
+    padding: 20px;
+  }
+
+  &__title {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: $primary-color;
+  }
+
+  &__number,
+  &__duration,
+  &__format,
+  &__start-date {
+    margin-bottom: 10px;
+  }
+
+  &__format-type {
+    font-weight: bold;
+  }
+
+  &__actions {
+    display: flex;
+    gap: 10px;
+  }
+}
+
+select {
+  width: 100%;
+}
+
+// Responsive Design
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  .title {
+    font-size: 24px;
+  }
+
+  input,
+  textarea,
+  .btn {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 600px) {
+  .book-button {
+    display: block;
+    text-align: center;
+  }
+
+  .course-grid__container {
+    grid-template-columns: 1fr;
+  }
+}
